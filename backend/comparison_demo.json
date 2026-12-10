@@ -1,0 +1,14 @@
+{
+  "offers": [
+    {"name":"Amul Milk 500ml","unit":"500 ml","platform":"Blinkit","platform_product_name":"Amul Milk 500ml","price":34,"original_price":36,"discount_percentage":5.56,"delivery_minutes":12,"image_url":"/comparison-assets/milk.png"},
+    {"name":"Amul Milk 500ml","unit":"500 ml","platform":"Zepto","platform_product_name":"Amul Milk 500ml","price":32,"original_price":36,"discount_percentage":11.11,"delivery_minutes":15},
+    {"name":"Tata Salt 1kg","unit":"1 kg","platform":"Blinkit","platform_product_name":"Tata Salt 1kg","price":28,"delivery_minutes":10,"image_url":"/comparison-assets/salt.png"},
+    {"name":"Tata Salt 1kg","unit":"1 kg","platform":"Zepto","platform_product_name":"Tata Salt 1kg","price":26,"delivery_minutes":16},
+    {"name":"Aashirvaad Atta 5kg","unit":"5 kg","platform":"Blinkit","platform_product_name":"Aashirvaad Atta 5kg","price":265,"delivery_minutes":14,"image_url":"/comparison-assets/atta.png"},
+    {"name":"Aashirvaad Atta 5kg","unit":"5 kg","platform":"Zepto","platform_product_name":"Aashirvaad Atta 5kg","price":259,"delivery_minutes":18},
+    {"name":"Fortune Oil 1L","unit":"1 L","platform":"Blinkit","platform_product_name":"Fortune Oil 1L","price":145,"delivery_minutes":13,"image_url":"/comparison-assets/oil.png"},
+    {"name":"Fortune Oil 1L","unit":"1 L","platform":"Zepto","platform_product_name":"Fortune Oil 1L","price":149,"delivery_minutes":19},
+    {"name":"Maggi 70g","unit":"70 g","platform":"Blinkit","platform_product_name":"Maggi 70g","price":14,"delivery_minutes":11,"image_url":"/comparison-assets/noodles.png"},
+    {"name":"Maggi 70g","unit":"70 g","platform":"Zepto","platform_product_name":"Maggi 70g","price":15,"is_available":false}
+  ]
+}

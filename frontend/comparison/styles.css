@@ -1,0 +1,35 @@
+:root {
+    color-scheme: light;
+    font-family: "Segoe UI", system-ui, sans-serif;
+    color: #172b23;
+    background: #f2f6ee;
+}
+
+* { box-sizing: border-box; }
+main { max-width: 1080px; margin: auto; padding: clamp(16px, 4vw, 48px); }
+header { padding: clamp(20px, 5vw, 48px); background: #173f31; color: white; border-radius: 20px; }
+h1 { margin: 0; font-size: clamp(2rem, 6vw, 3.5rem); letter-spacing: -.05em; }
+header p { margin-bottom: 0; color: #ddeddf; }
+form, article { background: white; border: 1px solid #d9e3d6; border-radius: 16px; padding: 20px; }
+form { margin-top: 18px; display: flex; flex-wrap: wrap; gap: 14px; align-items: end; }
+label { display: grid; gap: 6px; font-size: .9rem; font-weight: 600; flex: 1 1 130px; }
+.search-label { flex-basis: 240px; }
+input, select, button { font: inherit; }
+input:not([type="checkbox"]), select { width: 100%; border: 1px solid #a8b9ab; border-radius: 8px; padding: 9px; }
+.checkbox { display: flex; align-items: center; min-height: 40px; }
+input[type="checkbox"] { accent-color: #145437; }
+button { border: 0; border-radius: 8px; padding: 10px 18px; background: #145437; color: white; font-weight: 650; cursor: pointer; }
+:focus-visible { outline: 3px solid #287b51; outline-offset: 3px; }
+#results { display: grid; gap: 14px; }
+article { display: grid; grid-template-columns: 128px minmax(0, 1fr); gap: 20px; }
+article img { width: 128px; aspect-ratio: 1; object-fit: cover; border-radius: 12px; background: #edf3e9; }
+h2 { margin: 0 0 12px; font-size: 1.25rem; }
+.offers { display: grid; gap: 8px; padding: 0; list-style: none; margin: 0; }
+.offer { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 8px 16px; border: 1px solid #e0e8dd; padding: 10px 12px; border-radius: 10px; }
+.best { border-color: #88b199; background: #eaf5ea; }
+.details { width: 100%; margin: 0; color: #41584b; font-size: .88rem; }
+.price { font-weight: 700; }
+@media (max-width: 560px) {
+    article { grid-template-columns: 1fr; gap: 10px; }
+    article img { width: 96px; }
+}

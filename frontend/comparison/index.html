@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="en">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Grocery Price Comparison</title>
+    <link rel="stylesheet" href="/comparison-assets/styles.css">
+    <script defer src="/comparison-assets/comparison.js"></script>
+</head>
+<body>
+    <main>
+        <header>
+            <h1>Grocery price comparison</h1>
+            <p>Compare stored prices, availability, and delivery estimates across platforms.</p>
+        </header>
+        <form id="search-form">
+            <label class="search-label">Product name
+                <input name="query" type="search" value="milk" placeholder="Try milk, atta, or salt" required>
+            </label>
+            <label>Min price (₹)<input name="min_price" type="number" min="0" step="0.01" placeholder="Any"></label>
+            <label>Max price (₹)<input name="max_price" type="number" min="0" step="0.01" placeholder="Any"></label>
+            <label>Sort offers
+                <select name="sort_order">
+                    <option value="asc">Lowest price first</option>
+                    <option value="desc">Highest price first</option>
+                </select>
+            </label>
+            <label class="checkbox"><input name="available_only" type="checkbox"> In stock only</label>
+            <button type="submit">Compare prices</button>
+        </form>
+        <p id="status" role="status" aria-live="polite"></p>
+        <section id="results" aria-label="Comparison results"></section>
+    </main>
+</body>
+</html>
